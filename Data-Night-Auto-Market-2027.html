@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Night — Auto Market 2027 · James Silva</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#061a3a;color:#fff}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 0}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid #d71920;padding-bottom:10px}
+.logo{font-size:34px;font-weight:900;letter-spacing:1px}.logo span{color:#ffcf3f}
+.live{color:#ff4d4d;font-weight:900}
+.kicker{color:#ffcf3f;font-weight:900;letter-spacing:2px;margin-top:18px}
+h1{font-size:42px;line-height:1.05;margin:8px 0}
+.sub{color:#cfe0ff;font-size:17px}
+.race{background:#0a2a5c;border:1px solid #24509b;border-radius:14px;padding:18px;margin:16px 0}
+.race h2{margin:0 0 14px;font-size:15px;letter-spacing:2px;color:#ffcf3f}
+.row{margin:12px 0}.label{display:flex;justify-content:space-between;font-weight:800}
+.num{font-size:34px;font-weight:900}
+.bar{height:22px;border-radius:4px;margin-top:5px}
+.blue{background:#2f7bff}.red{background:#d71920}.gold{background:#ffcf3f}
+.call{font-size:19px;line-height:1.4}.call b{color:#ffcf3f}
+.sales{display:flex;gap:10px;align-items:flex-end;height:150px;margin-top:10px}
+.col{flex:1;text-align:center}.col .b{background:#2f7bff;border-radius:6px 6px 0 0}
+.col.win .b{background:#d71920}.col strong{font-size:26px}.col small{display:block;color:#cfe0ff;margin-top:6px}
+.sources a{color:#8fc1ff}
+.sources li{margin:9px 0;line-height:1.4}
+.ticker{overflow:hidden;background:#d71920;white-space:nowrap;margin-top:22px;padding:10px 0;font-weight:900}
+.ticker div{display:inline-block;animation:move 28s linear infinite}
+@keyframes move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:560px){h1{font-size:32px}.num{font-size:28px}.logo{font-size:27px}}
+</style></head><body><main class="wrap">
+<div class="top"><div class="logo">DATA <span>NIGHT</span></div><div class="live">● LIVE</div></div>
+<div class="kicker">KEY RACE ALERT · AUTO MARKET 2027</div>
+<h1>Fed raises rates.<br>Car buyers hold.</h1>
+<p class="sub">95 months of Federal Reserve data · 2019–2026 · Analyst: <b>James Silva</b> · Built with SQL + Tableau</p>
+
+<section class="race"><h2>1 · THE RATE RACE</h2>
+<div class="row"><div class="label"><span>FED RATE</span><span class="num">5.33%</span></div><div class="bar blue" style="width:62%"></div></div>
+<div class="row"><div class="label"><span>CAR LOAN APR ✓</span><span class="num">8.65%</span></div><div class="bar red" style="width:100%"></div></div>
+<p class="call">✓ <b>Projection:</b> Car loans follow the Fed — late. Fed fell to 3.88%. Loans stayed at <b>7.47%</b>. Expensive fast, cheap slowly.</p></section>
+
+<section class="race"><h2>2 · CAR SALES · MILLIONS / YEAR</h2>
+<div class="sales">
+<div class="col"><strong>17M</strong><div class="b" style="height:105px"></div><small>2019</small></div>
+<div class="col"><strong>9M</strong><div class="b" style="height:55px"></div><small>2020 COVID</small></div>
+<div class="col"><strong>13M</strong><div class="b" style="height:80px"></div><small>2022 NO CHIPS</small></div>
+<div class="col win"><strong>16M ✓</strong><div class="b" style="height:100px"></div><small>2023–26</small></div>
+</div>
+<p class="call">✓ <b>Called:</b> expensive loans did <b>not</b> kill sales. Empty lots did.</p></section>
+
+<section class="race"><h2>3 · 2027 PAYMENT · IF RATES RISE 1 POINT</h2>
+<div class="row"><div class="label"><span>NEW CAR · GOOD CREDIT ($42,000)</span><span class="num">$723/mo</span></div><div class="bar blue" style="width:78%"></div><small>was $703 · +$20/mo</small></div>
+<div class="row"><div class="label"><span>USED · WEAK CREDIT ($25,000)</span><span class="num">$491/mo</span></div><div class="bar red" style="width:53%"></div><small>was $478 · total interest $10,340</small></div>
+<p class="call">Stretching to 84 months hides it: $641/mo, but <b>$11,870</b> in interest.</p></section>
+
+<section class="race"><h2>4 · LATE PAY</h2>
+<div class="row"><div class="label"><span>AUTO LOANS 90+ DAYS LATE</span><span class="num">5.66% ✓</span></div><div class="bar gold" style="width:100%"></div></div>
+<p class="call">Q3 2026 — highest since 2003, up from 5.02% a year earlier. Sales survived high rates. <b>Paying</b> is where the damage shows.</p></section>
+
+<section class="race"><h2>✓ THE CALL</h2>
+<p class="call">2027 hikes probably won't crash car sales. They raise payments, stretch loans, and hit weak-credit buyers hardest. <b>Watch late payments, not empty showrooms.</b></p>
+<p>Correlation is not causation · 0% APR deals can change this</p></section>
+
+<section class="race sources"><h2>SOURCES — CHECK EVERY NUMBER</h2><ul>
+<li><a href="https://fred.stlouisfed.org/series/FEDFUNDS">FRED · FEDFUNDS</a> — Federal funds effective rate, monthly</li>
+<li><a href="https://fred.stlouisfed.org/series/TERMCBAUTO48NS">FRED · TERMCBAUTO48NS</a> — New-auto 48-month loan APR, quarterly</li>
+<li><a href="https://fred.stlouisfed.org/series/TOTALSA">FRED · TOTALSA</a> — Total vehicle sales, monthly</li>
+<li>New York Fed, Household Debt and Credit, Q3 2026 — auto balances 90+ days late: 5.66%</li>
+<li>Experian, State of the Automotive Finance Market, Q3 2026 — new APR 6.36%, used APR 11.16%</li>
+<li>Federal Reserve, Summary of Economic Projections, Dec 2026 — median 4.6% at end of 2027</li>
+</ul></section>
+</main>
+<div class="ticker"><div>RESULTS · FED 5.33% ▲ · CAR LOAN APR 8.65% ▲ · SALES BACK TO 16M ✓ · LATE PAYMENTS RECORD 5.66% ▲ · 2027 PAYMENT +$20/MO · WEAK CREDIT HIT HARDEST · SQL + TABLEAU · FRED + NY FED + EXPERIAN ·&nbsp;RESULTS · FED 5.33% ▲ · CAR LOAN APR 8.65% ▲ · SALES BACK TO 16M ✓ · LATE PAYMENTS RECORD 5.66% ▲ · 2027 PAYMENT +$20/MO · WEAK CREDIT HIT HARDEST · SQL + TABLEAU · FRED + NY FED + EXPERIAN ·&nbsp;</div></div>
+</body></html>
