@@ -2,7 +2,7 @@
 
 **By James Silva — Data Analyst** · SQL · Tableau · Python
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard-v2.png)
 
 ## The Question
 If the Federal Reserve raises interest rates in 2027, what happens to car loan payments, vehicle sales, and late payments in the United States — and who gets hit hardest?
